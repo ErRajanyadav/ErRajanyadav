@@ -18,7 +18,7 @@
 
 - 🎬 YouTube SEO: titles, descriptions, tags, thumbnails & growth packs
 
-- 🌐 Website Designer — designed & built 6 websites: portfolios, landing pages & a digital wedding invitation
+- 🌐 Website Designer — designed & built 8 websites: portfolios, landing pages & web apps
 
 - 📍 Based in Bhavnagar, Gujarat, India
 
@@ -104,26 +104,34 @@
 
 ## 🚀 Featured Projects
 
+### 🔧 Technical Projects
+
 | Project | Description | Tech Stack |
 |---|---|---|
-| [rajan-portfolio](https://rajan-portfolio-lemon.vercel.app) | My portfolio website: admin dashboard, contact form & analytics | Node.js, Express, PostgreSQL |
-| [animated-portfolio](https://github.com/Rajanyadav2509/animated-portfolio) | Animated portfolio website: video-exact dark design, all pages animated & responsive | HTML, CSS, JavaScript |
-| [ai-assistant-app](https://github.com/Rajanyadav2509/ai-assistant-app) | Riya AI assistant app: chat, exam prep & Dost mode with voice and PDF notes | JavaScript, Groq, OpenAI, Gemini |
-| [mcq-learning-system-raspberry-pi](https://github.com/Rajanyadav2509/mcq-learning-system-raspberry-pi) | Hardware MCQ Learning System on Raspberry Pi: Flask admin panel + Tkinter touch quiz, Design Engineering 2B | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
-| [preplib-landing](https://github.com/Rajanyadav2509/preplib-landing) | PrepLib landing page: virtual study library — live camera-on study rooms, XP rewards, exam communities | HTML, CSS, JavaScript |
-| [wedding-invitation-website](https://github.com/Rajanyadav2509/wedding-invitation-website) | Digital wedding invitation: maroon-and-gold patrika scroll, tap-to-open gate, live countdown, gallery | HTML, CSS, JavaScript |
-| [qr-dine-restaurant-management-system](https://github.com/Rajanyadav2509/qr-dine-restaurant-management-system) | Bhukhad Bachelors — QR-based restaurant management system: owner dashboard, QR table ordering with PIN, billing with UPI QR, analytics | HTML, CSS, JavaScript |
-| [agency-os-ceo-dashboard](https://github.com/Rajanyadav2509/agency-os-ceo-dashboard) | AgencyOS — CEO dashboard for a digital marketing agency: team, tasks, clients, Meta Ads, finance, leads, social connections | HTML, CSS, JavaScript |
-| [docuvoice-reader](https://github.com/Rajanyadav2509/docuvoice-reader) | DocuVoice Reader — accessible OCR + text-to-speech document reader for visually impaired users: camera capture, DSP image preprocessing, multi-language neural voices | Python, Tkinter, Tesseract OCR, NumPy DSP, edge-tts |
+| [MCQ Based Learning System using Raspberry Pi](https://github.com/Rajanyadav2509/mcq-learning-system-raspberry-pi) | Hardware MCQ learning system on Raspberry Pi: Flask admin panel + Tkinter touch quiz, Design Engineering 2B | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
+| [DocuVoice Reader](https://github.com/Rajanyadav2509/docuvoice-reader) | Accessible OCR + text-to-speech document reader for visually impaired users: camera capture, DSP image preprocessing, multi-language neural voices | Python, Tkinter, Tesseract OCR, NumPy DSP, edge-tts |
+| Smart Door Lock System | Hardware-based smart door lock: Arduino UNO + RFID access control | Arduino UNO, Embedded C, RFID |
 
+### 🎨 Portfolio
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [Nitesh Portfolio](https://nitesh-portfolio-rouge.vercel.app) | Portfolio website for Nitesh Kumar, video editor: highlights, reels & contact | HTML, CSS, JavaScript |
+| [Sandhya Portfolio](https://sandhya-07-portfolio.vercel.app) | Portfolio website for Sandhya Kumari, embedded systems student | HTML, CSS, JavaScript |
+| [My Animated Portfolio](https://github.com/Rajanyadav2509/animated-portfolio) | Animated portfolio website: video-exact dark design, all pages animated & responsive | HTML, CSS, JavaScript |
+
+### 🌐 Landing Pages & Web Apps
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [QR Dine — Bhukhad Bachelors](https://github.com/Rajanyadav2509/qr-dine-restaurant-management-system) | QR-based restaurant management system: owner dashboard, QR table ordering with PIN, billing with UPI QR, analytics | HTML, CSS, JavaScript |
+| [AgencyOS — CEO Dashboard](https://github.com/Rajanyadav2509/agency-os-ceo-dashboard) | CEO dashboard for a digital marketing agency: team, tasks, clients, Meta Ads, finance, leads, social connections | HTML, CSS, JavaScript |
 
 ## Website Previews
 
 ![Main portfolio](main-portfolio-preview.png)
 
 ![Animated portfolio](https://raw.githubusercontent.com/Rajanyadav2509/animated-portfolio/main/screenshot.png)
-
-![AI assistant app](https://raw.githubusercontent.com/Rajanyadav2509/ai-assistant-app/main/screenshot.png)
 
 [![MCQ admin panel](https://raw.githubusercontent.com/Rajanyadav2509/mcq-learning-system-raspberry-pi/main/screenshots/admin-panel.png)](https://mcq-learning-system-raspberry-pi.onrender.com/)
 
@@ -136,12 +144,6 @@
 [![PrepLib landing](preplib-preview.png)](https://muse.ai/s/preplib-landing-preview-exp6xbxk6xspubu/8z9NgEVyx79QUGJuPOXUbRoBbcy3oOsJBP7nlpoSDAo)
 
 ![PrepLib study rooms](preplib-sections.png)
-
-[![Wedding invitation](wedding-opened.png)](https://muse.ai/s/wedding-invitation-website-nxa6zlxdxmyxnxg5/RyG_WSaj8v4XDa21SQGDo6gCDMXB-ZrOA4HQ5I9Fn68)
-
-![Wedding invitation gate](wedding-preview.png)
-
-![Wedding patrika](wedding-details.png)
 
 [![Bhukhad Bachelors dashboard](qr-dine-dashboard.png)](https://qr-dine-restaurant-management-system.vercel.app/)
 
