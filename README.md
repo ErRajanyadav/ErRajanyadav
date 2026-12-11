@@ -141,10 +141,6 @@
 
 [Watch the quiz video](https://raw.githubusercontent.com/Rajanyadav2509/mcq-learning-system-raspberry-pi/main/videos/quiz-demo.mp4)
 
-[![PrepLib landing](preplib-preview.png)](https://muse.ai/s/preplib-landing-preview-exp6xbxk6xspubu/8z9NgEVyx79QUGJuPOXUbRoBbcy3oOsJBP7nlpoSDAo)
-
-![PrepLib study rooms](preplib-sections.png)
-
 [![Bhukhad Bachelors dashboard](qr-dine-dashboard.png)](https://qr-dine-restaurant-management-system.vercel.app/)
 
 [![AgencyOS CEO dashboard](agencyos-dashboard.png)](https://agency-os-ceo-dashboard.vercel.app/)
