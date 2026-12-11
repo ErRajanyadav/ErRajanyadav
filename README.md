@@ -13,6 +13,7 @@
 - 🎓 B.Tech Electronics & Communication student (2024–2027)
 
 - 📜 Diploma in Computer Science & Engineering (2021–2024)
+- 🔌 Passionate about Embedded Systems & IoT — Raspberry Pi, Arduino, RFID and DSP projects
 
 - 🚀 Social Media Manager, helping founders & professionals grow on LinkedIn with content that builds trust and gets them found
 
