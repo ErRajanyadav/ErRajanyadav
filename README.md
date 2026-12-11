@@ -104,6 +104,7 @@
 | [wedding-invitation-website](https://github.com/Rajanyadav2509/wedding-invitation-website) | Digital wedding invitation: maroon-and-gold patrika scroll, tap-to-open gate, live countdown, gallery | HTML, CSS, JavaScript |
 | [qr-dine-restaurant-management-system](https://github.com/Rajanyadav2509/qr-dine-restaurant-management-system) | Bhukhad Bachelors — QR-based restaurant management system: owner dashboard, QR table ordering with PIN, billing with UPI QR, analytics | HTML, CSS, JavaScript |
 | [agency-os-ceo-dashboard](https://github.com/Rajanyadav2509/agency-os-ceo-dashboard) | AgencyOS — CEO dashboard for a digital marketing agency: team, tasks, clients, Meta Ads, finance, leads, social connections | HTML, CSS, JavaScript |
+| [docuvoice-reader](https://github.com/Rajanyadav2509/docuvoice-reader) | DocuVoice Reader — accessible OCR + text-to-speech document reader for visually impaired users: camera capture, DSP image preprocessing, multi-language neural voices | Python, Tkinter, Tesseract OCR, NumPy DSP, edge-tts |
 
 
 ## Website Previews
