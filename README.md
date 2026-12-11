@@ -2,9 +2,9 @@
 
 # Hi there, I'm Er. Rajan Yadav 👋
 
-![Profile views](https://komarev.com/ghpvc/?username=Rajanyadav2509&style=flat-square&color=blue)
+![Profile views](https://komarev.com/ghpvc/?username=ErRajanyadav&style=flat-square&color=blue)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajan-yadav-9638452a5)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rajanyadav2509)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ErRajanyadav)
 
 </div>
 
@@ -84,17 +84,17 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/Rajanyadav2509">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rajanyadav2509&theme=github_dark" alt="Rajan's GitHub stats" />
+  <a href="https://github.com/ErRajanyadav">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ErRajanyadav&theme=github_dark" alt="Rajan's GitHub stats" />
   </a>
-  <a href="https://github.com/Rajanyadav2509">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rajanyadav2509&theme=github_dark" alt="Top languages" />
+  <a href="https://github.com/ErRajanyadav">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ErRajanyadav&theme=github_dark" alt="Top languages" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rajanyadav2509">
-    <img src="https://streak-stats.demolab.com/?user=Rajanyadav2509&theme=dark&hide_border=true" alt="GitHub Streak" />
+  <a href="https://github.com/ErRajanyadav">
+    <img src="https://streak-stats.demolab.com/?user=ErRajanyadav&theme=dark&hide_border=true" alt="GitHub Streak" />
   </a>
 </p>
 
@@ -109,8 +109,8 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| [MCQ Based Learning System using Raspberry Pi](https://github.com/Rajanyadav2509/mcq-learning-system-raspberry-pi) | Hardware MCQ learning system on Raspberry Pi: Flask admin panel + Tkinter touch quiz, Design Engineering 2B | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
-| [DocuVoice Reader](https://github.com/Rajanyadav2509/docuvoice-reader) | Accessible OCR + text-to-speech document reader for visually impaired users: camera capture, DSP image preprocessing, multi-language neural voices | Python, Tkinter, Tesseract OCR, NumPy DSP, edge-tts |
+| [MCQ Based Learning System using Raspberry Pi](https://github.com/ErRajanyadav/mcq-learning-system-raspberry-pi) | Hardware MCQ learning system on Raspberry Pi: Flask admin panel + Tkinter touch quiz, Design Engineering 2B | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
+| [DocuVoice Reader](https://github.com/ErRajanyadav/docuvoice-reader) | Accessible OCR + text-to-speech document reader for visually impaired users: camera capture, DSP image preprocessing, multi-language neural voices | Python, Tkinter, Tesseract OCR, NumPy DSP, edge-tts |
 | Smart Door Lock System | Hardware-based smart door lock: Arduino UNO + RFID access control | Arduino UNO, Embedded C, RFID |
 
 ### 🎨 Portfolio
@@ -119,28 +119,29 @@
 |---|---|---|
 | [Nitesh Portfolio](https://nitesh-portfolio-rouge.vercel.app) | Portfolio website for Nitesh Kumar, video editor: highlights, reels & contact | HTML, CSS, JavaScript |
 | [Sandhya Portfolio](https://sandhya-07-portfolio.vercel.app) | Portfolio website for Sandhya Kumari, embedded systems student | HTML, CSS, JavaScript |
-| [My Animated Portfolio](https://github.com/Rajanyadav2509/animated-portfolio) | Animated portfolio website: video-exact dark design, all pages animated & responsive | HTML, CSS, JavaScript |
+| [My Animated Portfolio](https://github.com/ErRajanyadav/animated-portfolio) | Animated portfolio website: video-exact dark design, all pages animated & responsive | HTML, CSS, JavaScript |
 
 ### 🌐 Landing Pages & Web Apps
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| [QR Dine — Bhukhad Bachelors](https://github.com/Rajanyadav2509/qr-dine-restaurant-management-system) | QR-based restaurant management system: owner dashboard, QR table ordering with PIN, billing with UPI QR, analytics | HTML, CSS, JavaScript |
-| [AgencyOS — CEO Dashboard](https://github.com/Rajanyadav2509/agency-os-ceo-dashboard) | CEO dashboard for a digital marketing agency: team, tasks, clients, Meta Ads, finance, leads, social connections | HTML, CSS, JavaScript |
+| [QR Dine — Bhukhad Bachelors](https://github.com/ErRajanyadav/qr-dine-restaurant-management-system) | QR-based restaurant management system: owner dashboard, QR table ordering with PIN, billing with UPI QR, analytics | HTML, CSS, JavaScript |
+| [AgencyOS — CEO Dashboard](https://github.com/ErRajanyadav/agency-os-ceo-dashboard) | CEO dashboard for a digital marketing agency: team, tasks, clients, Meta Ads, finance, leads, social connections | HTML, CSS, JavaScript |
+| [PrepLib Landing Page](https://github.com/ErRajanyadav/preplib-landing) | PrepLib landing page: virtual study library — live camera-on study rooms, XP rewards, exam communities | HTML, CSS, JavaScript |
 
 ## Website Previews
 
 ![Main portfolio](main-portfolio-preview.png)
 
-![Animated portfolio](https://raw.githubusercontent.com/Rajanyadav2509/animated-portfolio/main/screenshot.png)
+![Animated portfolio](https://raw.githubusercontent.com/ErRajanyadav/animated-portfolio/main/screenshot.png)
 
-[![MCQ admin panel](https://raw.githubusercontent.com/Rajanyadav2509/mcq-learning-system-raspberry-pi/main/screenshots/admin-panel.png)](https://mcq-learning-system-raspberry-pi.onrender.com/)
+[![MCQ admin panel](https://raw.githubusercontent.com/ErRajanyadav/mcq-learning-system-raspberry-pi/main/screenshots/admin-panel.png)](https://mcq-learning-system-raspberry-pi.onrender.com/)
 
 [Live demo — MCQ admin panel](https://mcq-learning-system-raspberry-pi.onrender.com/)
 
-[![Quiz demo — click to watch the full video](quiz-demo-preview.gif)](https://raw.githubusercontent.com/Rajanyadav2509/mcq-learning-system-raspberry-pi/main/videos/quiz-demo.mp4)
+[![Quiz demo — click to watch the full video](quiz-demo-preview.gif)](https://raw.githubusercontent.com/ErRajanyadav/mcq-learning-system-raspberry-pi/main/videos/quiz-demo.mp4)
 
-[Watch the quiz video](https://raw.githubusercontent.com/Rajanyadav2509/mcq-learning-system-raspberry-pi/main/videos/quiz-demo.mp4)
+[Watch the quiz video](https://raw.githubusercontent.com/ErRajanyadav/mcq-learning-system-raspberry-pi/main/videos/quiz-demo.mp4)
 
 [![Bhukhad Bachelors dashboard](qr-dine-dashboard.png)](https://qr-dine-restaurant-management-system.vercel.app/)
 
@@ -167,7 +168,7 @@ System: **POSITION → PILLARS → FORMATS → ENGAGEMENT → REVIEW**
 ## 🔗 Let's Connect
 
 [![CONNECT ON LINKEDIN](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajan-yadav-9638452a5)
-[![FOLLOW ON GITHUB](https://img.shields.io/badge/FOLLOW_ON_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rajanyadav2509)
+[![FOLLOW ON GITHUB](https://img.shields.io/badge/FOLLOW_ON_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ErRajanyadav)
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-22c55e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rajan-portfolio-lemon.vercel.app)
 [![INSTAGRAM](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/errajanyadav_/)
 [![WHATSAPP](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917905040238)
