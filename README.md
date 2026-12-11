@@ -14,6 +14,7 @@
 
 - 📜 Diploma in Computer Science & Engineering (2021–2024)
 - 🔌 Passionate about Embedded Systems & IoT — Raspberry Pi, Arduino, RFID and DSP projects
+- ⚙️ Specialized in Embedded Systems Engineering — Embedded C, Arduino, Raspberry Pi, RFID & DSP
 
 - 🚀 Social Media Manager, helping founders & professionals grow on LinkedIn with content that builds trust and gets them found
 
@@ -27,8 +28,8 @@
 
 ## 📄 Download Resume
 
-[![Download Social Media Marketing Resume](https://img.shields.io/badge/Download-Social%20Media%20Marketing%20Resume%20(PDF)-84cc16?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/ErRajanyadav/ErRajanyadav/main/Rajan-Yadav-Resume.pdf)
-[![Download Embedded Systems Resume](https://img.shields.io/badge/Download-Embedded%20Systems%20Resume%20(PDF)-2563eb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/ErRajanyadav/ErRajanyadav/main/Rajan_Yadav_Embedded_Systems_Resume.pdf)
+[![Download Non-Technical Resume](https://img.shields.io/badge/Download-Non--Technical%20Resume%20—%20Social%20Media%20Marketing%20(PDF)-84cc16?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/ErRajanyadav/ErRajanyadav/main/Rajan-Yadav-Resume.pdf)
+[![Download Technical Resume](https://img.shields.io/badge/Download-Technical%20Resume%20—%20Embedded%20Systems%20(PDF)-2563eb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/ErRajanyadav/ErRajanyadav/main/Rajan_Yadav_Embedded_Systems_Resume.pdf)
 
 ## 🛠️ Tech Stack
 
