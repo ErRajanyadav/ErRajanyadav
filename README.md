@@ -25,6 +25,11 @@
 
 - 🌱 Always learning, always building
 
+## 📄 Download Resume
+
+[![Download Social Media Marketing Resume](https://img.shields.io/badge/Download-Social%20Media%20Marketing%20Resume%20(PDF)-84cc16?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/ErRajanyadav/ErRajanyadav/main/Rajan-Yadav-Resume.pdf)
+[![Download Embedded Systems Resume](https://img.shields.io/badge/Download-Embedded%20Systems%20Resume%20(PDF)-2563eb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/ErRajanyadav/ErRajanyadav/main/Rajan_Yadav_Embedded_Systems_Resume.pdf)
+
 ## 🛠️ Tech Stack
 
 **Frontend**
