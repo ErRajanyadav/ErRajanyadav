@@ -38,6 +38,7 @@
 ![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
+![Tkinter](https://img.shields.io/badge/-Tkinter-306998?style=flat)
 
 **Database**
 
@@ -48,6 +49,15 @@
 
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 ![IoT](https://img.shields.io/badge/-IoT-00979D?style=flat)
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+![Embedded C](https://img.shields.io/badge/-Embedded%20C-00599C?style=flat&logo=c&logoColor=white)
+![RFID](https://img.shields.io/badge/-RFID-6C3483?style=flat)
+
+**Image Processing & DSP**
+
+![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![OCR / Image Processing](https://img.shields.io/badge/-OCR%20%2F%20Image%20Processing-2E86C1?style=flat)
+![Digital Signal Processing](https://img.shields.io/badge/-Digital%20Signal%20Processing-1F618D?style=flat)
 
 **Tools & DevOps**
 
