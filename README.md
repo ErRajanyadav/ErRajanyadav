@@ -109,7 +109,7 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| [MCQ Based Learning System using Raspberry Pi](https://github.com/ErRajanyadav/mcq-learning-system-raspberry-pi) | Hardware MCQ learning system on Raspberry Pi: Flask admin panel + Tkinter touch quiz, Design Engineering 2B | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
+| [MCQ Based Learning System using Raspberry Pi](https://github.com/ErRajanyadav/mcq-learning-system-raspberry-pi) | Hardware MCQ learning system on Raspberry Pi: Flask admin panel + Tkinter touch quiz, Design Engineering 2B · [Project report (PDF)](https://github.com/ErRajanyadav/mcq-learning-system-raspberry-pi/blob/main/docs/Final_DE_report.pdf) | Python, Flask, Tkinter, SQLite, Raspberry Pi, IoT |
 | [DocuVoice Reader](https://github.com/ErRajanyadav/docuvoice-reader) | Accessible OCR + text-to-speech document reader for visually impaired users: camera capture, DSP image preprocessing, multi-language neural voices | Python, Tkinter, Tesseract OCR, NumPy DSP, edge-tts |
 | Smart Door Lock System | Hardware-based smart door lock: Arduino UNO + RFID access control | Arduino UNO, Embedded C, RFID |
 
