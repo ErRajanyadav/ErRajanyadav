@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.gif?v=6" alt="Er. Rajan Yadav: Social Media Manager, Embedded System Engineer, Website Designer" width="880"/>
+<img src="assets/hero.gif?v=7" alt="Er. Rajan Yadav: Social Media Manager, Embedded System Engineer, Website Designer" width="880"/>
 
 <img src="assets/about.svg" alt="About Er. Rajan Yadav" width="880"/>
 
