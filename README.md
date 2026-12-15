@@ -33,7 +33,13 @@
 
 <img src="assets/header-tools.svg" alt="Tools" width="880"/>
 
-<img src="https://skillicons.dev/icons?i=python,c,arduino,raspberrypi,opencv,flask,sqlite,html,css,js,nodejs,express,git,github,notion&theme=dark&perline=8" alt="Python, C, Arduino, Raspberry Pi, OpenCV, Flask, SQLite, HTML, CSS, JavaScript, Node.js, Express, Git, GitHub, Canva, Notion"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=arduino&theme=dark" alt="Arduino" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=raspberrypi&theme=dark" alt="Raspberry Pi" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=flask&theme=dark" alt="Flask" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" width="54"/>
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express&theme=dark" alt="Express" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="54"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=notion&theme=dark" alt="Notion" width="54"/>
+</p>
 
 `Embedded C` · `RFID` · `IoT` · `DSP` · `OCR` · `Tkinter` · `Canva`
 
