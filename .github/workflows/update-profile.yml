@@ -34,6 +34,8 @@ jobs:
   contrib-3d:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generate 3D contribution city
         uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
