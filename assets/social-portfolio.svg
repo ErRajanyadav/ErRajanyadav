@@ -4,7 +4,7 @@
 <radialGradient id="gspf0"><stop offset="0%" stop-color="#ccff00" stop-opacity="0.35"/><stop offset="100%" stop-color="#ccff00" stop-opacity="0"/></radialGradient>
 <clipPath id="clipspf"><rect width="100%" height="100%" rx="18"/></clipPath>
 </defs>
-<g opacity="0"><!--cardReveal--><animate attributeName="opacity" from="0" to="1" begin="4.0s" dur="0.8s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="4.0s" dur="0.8s" fill="freeze"/>
+<g transform="translate(144.0 38.0)"><g opacity="0"><!--cardReveal--><animate attributeName="opacity" from="0" to="1" begin="4.0s" dur="0.55s" fill="freeze"/><animateTransform attributeName="transform" type="scale" values="0.8;1.04;1" keyTimes="0;0.7;1" begin="4.0s" dur="0.55s" fill="freeze"/><g transform="translate(-144.0 -38.0)">
 <g clip-path="url(#clipspf)">
 <rect width="288" height="76" fill="url(#bgspf)"/>
 <circle cx="270" cy="6" r="130" fill="url(#gspf0)"><animateTransform attributeName="transform" type="translate" values="0 0;-18 10;0 0" dur="15s" repeatCount="indefinite"/></circle>
@@ -16,5 +16,5 @@
 <text x="76" y="33" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">Portfolio</text>
 <text x="76" y="55" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f4f6ff">rajan-portfolio-lemon</text>
 <text x="252" y="45" font-family="'SF Mono',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="700" fill="#ccff00">-&gt;</text>
-</g>
+</g></g></g>
 </svg>
