@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="76" viewBox="0 0 288 76" role="img">
+<defs>
+<linearGradient id="bgspf" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1136"/><stop offset="55%" stop-color="#0a0f2e"/><stop offset="100%" stop-color="#080d28"/></linearGradient>
+<radialGradient id="gspf0"><stop offset="0%" stop-color="#ccff00" stop-opacity="0.35"/><stop offset="100%" stop-color="#ccff00" stop-opacity="0"/></radialGradient>
+<clipPath id="clipspf"><rect width="100%" height="100%" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clipspf)">
+<rect width="288" height="76" fill="url(#bgspf)"/>
+<circle cx="270" cy="6" r="130" fill="url(#gspf0)"><animateTransform attributeName="transform" type="translate" values="0 0;-18 10;0 0" dur="15s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="0.75" y="0.75" width="286.5" height="74.5" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+
+<circle cx="42" cy="38" r="21" fill="#ccff00" fill-opacity="0.16"/>
+<g transform="translate(31,27) scale(0.92)"><circle cx="12" cy="12" r="10" fill="none" stroke="#ccff00" stroke-width="2.2"/><ellipse cx="12" cy="12" rx="4.6" ry="10" fill="none" stroke="#ccff00" stroke-width="1.8"/><path d="M2.4 12h19.2" stroke="#ccff00" stroke-width="1.8"/></g>
+<text x="76" y="33" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">Portfolio</text>
+<text x="76" y="55" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f4f6ff">rajan-portfolio-lemon</text>
+<text x="252" y="45" font-family="'SF Mono',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="700" fill="#ccff00">-&gt;</text>
+</svg>

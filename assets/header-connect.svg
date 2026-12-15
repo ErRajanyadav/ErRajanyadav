@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="58" viewBox="0 0 880 58" role="img">
+<defs>
+<linearGradient id="bghc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1136"/><stop offset="55%" stop-color="#0a0f2e"/><stop offset="100%" stop-color="#080d28"/></linearGradient>
+<radialGradient id="ghc0"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<clipPath id="cliphc"><rect width="100%" height="100%" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#cliphc)">
+<rect width="880" height="58" fill="url(#bghc)"/>
+<circle cx="60" cy="0" r="180" fill="url(#ghc0)"><animateTransform attributeName="transform" type="translate" values="0 0;26 8;0 0" dur="17s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="0.75" y="0.75" width="878.5" height="56.5" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+
+<text x="28" y="36" font-family="'SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" font-weight="600" fill="#ccff00">~/connect</text>
+<text x="852" y="36" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#7c86b3">fastest reply on LinkedIn</text>
+<rect x="742" y="52" width="110" height="3" rx="1.5" fill="#ccff00" fill-opacity="0.8"/>
+</svg>

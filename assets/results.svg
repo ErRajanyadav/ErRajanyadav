@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="266" viewBox="0 0 880 266" role="img">
+<defs>
+<linearGradient id="bgresults" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1136"/><stop offset="55%" stop-color="#0a0f2e"/><stop offset="100%" stop-color="#080d28"/></linearGradient>
+<radialGradient id="gresults0"><stop offset="0%" stop-color="#84cc16" stop-opacity="0.28"/><stop offset="100%" stop-color="#84cc16" stop-opacity="0"/></radialGradient><radialGradient id="gresults1"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0.4"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<clipPath id="clipresults"><rect width="100%" height="100%" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clipresults)">
+<rect width="880" height="266" fill="url(#bgresults)"/>
+<circle cx="120" cy="258" r="260" fill="url(#gresults0)"><animateTransform attributeName="transform" type="translate" values="0 0;30 -20;0 0" dur="20s" repeatCount="indefinite"/></circle><circle cx="820" cy="0" r="280" fill="url(#gresults1)"><animateTransform attributeName="transform" type="translate" values="0 0;-34 22;0 0" dur="17s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="0.75" y="0.75" width="878.5" height="264.5" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+
+<text x="48" y="52" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#f4f6ff">Amarendra Nath Sasmal</text>
+<text x="48" y="76" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#a7b0d8">Time Reset Mentor, LinkedIn managed by me</text>
+<text x="48" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f4f6ff">3,058</text><text x="48" y="152" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">followers</text><text x="196" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f4f6ff">1,432</text><text x="196" y="152" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">profile views</text>
+<text x="48" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f4f6ff">1,029</text><text x="48" y="220" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">post impressions</text><text x="196" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f4f6ff">77</text><text x="196" y="220" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">search appearances</text>
+<line x1="440" y1="36" x2="440" y2="216" stroke="#ffffff" stroke-opacity="0.10"/>
+<text x="488" y="52" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#f4f6ff">Alexx Roy</text>
+<text x="488" y="76" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#a7b0d8">Creator personal brand, Freedom Lifestyle</text>
+<text x="488" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f4f6ff">2,740</text><text x="488" y="152" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">followers</text><text x="636" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f4f6ff">533</text><text x="636" y="152" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">profile views</text>
+<text x="488" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f4f6ff">821</text><text x="488" y="220" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">post impressions</text><text x="636" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f4f6ff">30</text><text x="636" y="220" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">search appearances</text>
+<text x="48" y="244" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#7c86b3">Plus: 100+ LinkedIn posts created and managed, 2 clients, 1 year hands-on at Freedom Lifestyle.</text>
+</svg>

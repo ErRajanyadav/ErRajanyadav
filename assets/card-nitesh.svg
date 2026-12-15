@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="152" viewBox="0 0 436 152" role="img">
+<defs>
+<linearGradient id="bgcard-nitesh.svg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1136"/><stop offset="55%" stop-color="#0a0f2e"/><stop offset="100%" stop-color="#080d28"/></linearGradient>
+<radialGradient id="gcard-nitesh.svg0"><stop offset="0%" stop-color="#fb923c" stop-opacity="0.32"/><stop offset="100%" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+<clipPath id="clipcard-nitesh.svg"><rect width="100%" height="100%" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clipcard-nitesh.svg)">
+<rect width="436" height="152" fill="url(#bgcard-nitesh.svg)"/>
+<circle cx="430" cy="-10" r="170" fill="url(#gcard-nitesh.svg0)"><animateTransform attributeName="transform" type="translate" values="0 0;-24 16;0 0" dur="15s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="0.75" y="0.75" width="434.5" height="150.5" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+
+<text x="26" y="46" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#f4f6ff">nitesh-portfolio</text>
+<text x="26" y="76" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#a7b0d8">Portfolio website for a video editor: brand work,</text>
+<text x="26" y="97" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#a7b0d8">video sections and channel cards.</text>
+<circle cx="31" cy="128" r="5.5" fill="#e34c26"/>
+<text x="44" y="133" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#a7b0d8">HTML / CSS / JS</text>
+<text x="410" y="133" text-anchor="end" font-family="'SF Mono',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#fb923c">visit site -&gt;</text>
+</svg>
